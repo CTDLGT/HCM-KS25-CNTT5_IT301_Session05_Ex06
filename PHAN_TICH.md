@@ -1,6 +1,5 @@
 # Bài 6 · Chèn điểm dừng GrabCar
 
-Bản tham khảo có hỗ trợ AI dành cho việc ôn tập. Đề yêu cầu bài nộp ở mức AI-0.
 
 ## 1. Chạy tay vòng dịch của mã cũ
 
